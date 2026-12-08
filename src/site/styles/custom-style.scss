@@ -37,6 +37,66 @@ body {
     color: #E0BD75;
   }
 
+  
+  /* ==================================
+     SIDEBAR - MINIMAL ARCHIVE
+     ================================== */
+
+  .filetree-sidebar {
+    background-color: #1C1D20;
+    border-right: 1px solid rgba(197, 161, 91, 0.15);
+  }
+
+  /* Remove folder indentation lines */
+
+  .filetree-sidebar .folder {
+    border-left: none !important;
+  }
+
+  /* Folder names */
+
+  .filetree-sidebar .foldername {
+    color: #C8C3B9;
+    transition: color 0.2s ease;
+  }
+
+  .filetree-sidebar .foldername:hover {
+    color: #C5A15B;
+  }
+
+  /* Folder icons */
+
+  .filetree-sidebar .foldername-wrapper svg {
+    color: #8C8578;
+    transition: color 0.2s ease;
+  }
+
+  .filetree-sidebar .folder:hover .foldername-wrapper svg {
+    color: #C5A15B;
+  }
+
+  /* Current page */
+
+  .filetree-sidebar .active-note {
+    background-color: rgba(197, 161, 91, 0.10);
+    border-left: 2px solid #C5A15B;
+    border-radius: 3px;
+  }
+
+  .filetree-sidebar .active-note a {
+    color: #D8B873;
+  }
+
+  /* Search box */
+
+  .filetree-sidebar input {
+    border-color: rgba(197, 161, 91, 0.15);
+  }
+
+  .filetree-sidebar input:focus {
+    border-color: #A98542;
+  }
+
   /* Decorative gold dividers */
 
   hr {
