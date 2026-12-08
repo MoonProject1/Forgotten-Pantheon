@@ -1,6 +1,6 @@
 
 body {
-  /* Forgotten Pantheon - Colour Palette */
+  /* Forgotten Pantheon colour palette */
 
   --background-primary: #191B20;
   --background-primary-alt: #20232A;
@@ -22,8 +22,10 @@ body {
   /* Headings */
 
   h1, h2, h3, h4, h5, h6 {
-  color: #C5A15B;
-}
+    color: #C5A15B !important;
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: 0.3px;
+  }
 
   /* Links */
 
@@ -35,23 +37,20 @@ body {
     color: #E0BD75;
   }
 
-  /* Dividers */
+  /* Decorative gold dividers */
 
-/* Decorative gold dividers */
+  hr {
+    border: none;
+    height: 2px;
+    margin: 2.5rem 0;
 
-hr {
-  border: none;
-  height: 2px;
-  margin: 2.5rem 0;
-
-  background: linear-gradient(
-    to right,
-    transparent,
-    #665638 10%,
-    #C5A15B 50%,
-    #665638 90%,
-    transparent
-  );
-}
+    background: linear-gradient(
+      to right,
+      transparent,
+      #665638 10%,
+      #C5A15B 50%,
+      #665638 90%,
+      transparent
+    );
   }
 }
