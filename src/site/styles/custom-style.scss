@@ -1,13 +1,43 @@
+
 body {
-    /***
-      ADD YOUR CUSTOM STYLING HERE. (INSIDE THE body {...} section.)
-      IT WILL TAKE PRECEDENCE OVER THE STYLING IN THE STYLE.CSS FILE.
-   ***/
-    //  background-color: white;
-    //  .content {
-    //   font-size: 14px;
-    //  }
-    //  h1 {
-    //   color: black;
-    //  }
+  /* Forgotten Pantheon - Colour Palette */
+
+  --background-primary: #191B20;
+  --background-primary-alt: #20232A;
+  --background-secondary: #24262D;
+  --background-secondary-alt: #2B2E36;
+
+  --text-normal: #D8D3C8;
+  --text-muted: #99958C;
+  --text-faint: #77736C;
+
+  --text-accent: #C5A15B;
+  --text-accent-hover: #E0BD75;
+
+  --interactive-accent: #A98542;
+  --interactive-accent-hover: #C5A15B;
+
+  --hr-color: #665638;
+
+  /* Headings */
+
+  h1, h2, h3, h4, h5, h6 {
+    color: #C5A15B;
+  }
+
+  /* Links */
+
+  a {
+    color: #C5A15B;
+  }
+
+  a:hover {
+    color: #E0BD75;
+  }
+
+  /* Dividers */
+
+  hr {
+    border-color: #665638;
+  }
 }
