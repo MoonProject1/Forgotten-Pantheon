@@ -24,8 +24,8 @@ Your journey begins here.
 
 Discover the lands, settlements, kingdoms, and regions that make up Aethyria.
 
-- [[Player Notes/3. World/World Overview\|World Overview]]
-- [[Player Notes/2. Locations/Locations\|Locations]]
+- [[Player Notes/2. World/World Overview\|World Overview]]
+- [[Player Notes/3. Locations/Locations\|Locations]]
 
 ### People & Organizations
 
